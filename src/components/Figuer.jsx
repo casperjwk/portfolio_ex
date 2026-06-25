@@ -1,11 +1,11 @@
-import img from "../images/img-1.jpg"
 
-function Figuer(){
+function Figuer({title, desc, url}){
 
   return(
   <figure>
-    <img alt="img-1" src={img} />
-    <figcaption>Work 1 description</figcaption>
+    <h2>{title}</h2>
+    <img alt="img" src={url} />
+    <figcaption>{desc}</figcaption>
   </figure>
 
   );
